@@ -46,8 +46,7 @@
             };
           };
         in
-        (syncDevice "Server" "X201E" "B2IDJRJ-EUC2IRM-UUQHBNT-MDJXDAN-3HYKARU-AMVFKNX-2IQAFIN-NWLI6QJ")
-        // (syncDevice "Server" "T54" "2IUACYR-PTA7BZT-YR6CLOR-IKLPVJY-LXZQ337-S5HJJW2-QG53HQA-TFM2XQL")
+        (syncDevice "Server" "T54" "2IUACYR-PTA7BZT-YR6CLOR-IKLPVJY-LXZQ337-S5HJJW2-QG53HQA-TFM2XQL")
         // (syncDevice "Personal" "Pseudo-Aurora"
           "LTOHBWQ-DNC5T45-JJGORGT-QYSXEOI-USCNKHT-K4EMF7T-TQ52LJ5-SYACMAJ"
         )
