@@ -14,9 +14,7 @@
     p7zip
     unrar
     #     unrar-free
-    (nerd-fonts.noto.overrideAttrs {
-      preInstall = "find -not -name NotoSansMNerdFont-Regular.ttf -delete";
-    })
+    nerd-fonts.noto-lite
   ];
   programs.nano.nanorc = builtins.readFile ../../../home/shells/nanorc;
 }

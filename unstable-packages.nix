@@ -18,4 +18,7 @@ in
     };
     vendorHash = "sha256-a8o69vrW6TfrYmBRlSNE4NqemJUBFQilsVj+qwLYcbo=";
   };
+  nerd-fonts.noto-lite = pkgs.nerd-fonts.noto.overrideAttrs {
+    preInstall = "find -not -name 'NotoSansMNerdFontMono*' -delete";
+  };
 }

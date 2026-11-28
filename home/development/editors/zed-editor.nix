@@ -82,23 +82,15 @@
   };
 
   # https://github.com/zed-industries/zed/issues/18982
-  home.activation.zed-editor =
-    let
-      # Same as /etc/nixos/system/modules/defaults/packages.nix
-      font-pkg = (
-        pkgs.nerd-fonts.noto.overrideAttrs {
-          preInstall = "find -not -name NotoSansMNerdFont-Regular.ttf -delete";
-        }
-      );
-    in
-    lib.mkIf config.programs.zed-editor.enable (
-      lib.hm.dag.entryAfter [ "writeBoundary" ] ''
-        src='${font-pkg}/share/'
-        dataHome='${config.xdg.dataHome}/'
-        path='fonts/truetype/NerdFonts/Noto/NotoSansMNerdFont-Regular.ttf'
-        if [ ! -e "$dataHome/$path" ]; then
-          run install $VERBOSE_ARG -D "$src/$path" "$dataHome/$path"
-        fi
-      ''
-    );
+  home.activation.zed-editor = lib.mkIf config.programs.zed-editor.enable (
+    # ToDo: cp all fonts from noto-lite
+    lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+      src='${pkgs.nerd-fonts.noto-lite}/share/'
+      dataHome='${config.xdg.dataHome}/'
+      path='fonts/truetype/NerdFonts/Noto/NotoSansMNerdFont-Regular.ttf'
+      if [ ! -e "$dataHome/$path" ]; then
+        run install $VERBOSE_ARG -D "$src/$path" "$dataHome/$path"
+      fi
+    ''
+  );
 }
