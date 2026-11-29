@@ -6,6 +6,10 @@
       url = "path:./abiotic-factor";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    heronite = {
+      url = "path:./heronite";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     nova-chatmix = {
       url = "github:icemoonmagic/nova-chatmix-linux/Rework";
       #url = "path:/home/roboticat/Projects/nova-chatmix-linux";
@@ -23,6 +27,7 @@
       lib = inputs.nixpkgs.lib;
       flakes = with inputs; [
         abiotic-factor
+        heronite
         nova-chatmix
         sshd-rando
       ];

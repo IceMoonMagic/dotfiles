@@ -168,7 +168,7 @@
               "applications:vesktop.desktop"
               "applications:io.github.dp0sk.Crosspipe.desktop"
               "applications:steam.desktop"
-              "applications:com.heroicgameslauncher.hgl.desktop"
+              "applications:app.heronite.Heronite.desktop"
               #"applications:md.obsidian.Obsidian.desktop"
             ];
           }

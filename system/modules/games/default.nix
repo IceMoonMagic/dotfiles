@@ -6,13 +6,9 @@
 }:
 
 {
-  imports = [
-    ./ge-proton-update.nix
-    ./nintendo.nix
-  ];
   options.games = {
     all = lib.mkEnableOption "All Game Stuff";
-    main = lib.mkEnableOption "Steam, Heroic, MangoHud, etc.";
+    main = lib.mkEnableOption "Steam, Heronite, MangoHud, etc.";
     mods = lib.mkEnableOption "Mod Managers";
     minecraft = lib.mkEnableOption "Prism Launcher";
     gacha = lib.mkEnableOption "Regrettable Decisions";
@@ -36,15 +32,14 @@
       with pkgs;
       (lib.optionals config.games.main [
         steamcmd
-        heroic
+        heronite
         mangohud
         wine64
-        protontricks
-        protonup-qt
       ])
       ++ (lib.optionals config.games.mods [
         satisfactorymodmanager
         r2modman
+        limo
       ])
       ++ (lib.optionals config.games.minecraft [
         prismlauncher

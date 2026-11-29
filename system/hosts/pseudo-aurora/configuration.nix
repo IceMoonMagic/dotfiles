@@ -59,8 +59,6 @@
   };
 
   games.all = true;
-  games.nintendo = false;
-  games.geProtonUpdate.directory = "/mnt/sda/games/Wine/compatibilitytools.d/";
   headsets.enable = true;
   headsets.chatmix = true;
   services.sshd.enable = true;
