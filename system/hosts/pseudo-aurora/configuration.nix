@@ -48,15 +48,17 @@
     ];
   };
   home-manager.users.roboticat = {
-    imports = [
-      ../../../home/base.nix
-      ../../../home/desktops
-      ../../../home/development/editors
-      ../../../home/games
-      ../../../home/accounts/icemoon.git.nix
-      ../../../home/accounts/roboticat.home.nix
+    imports = builtins.map (p: ../../../home + p) [
+      /base.nix
+      /desktops
+      /development/editors
+      /games
+      /accounts/icemoon.git.nix
+      /accounts/roboticat.home.nix
     ];
   };
+
+  system.autoUpgrade.operation = "boot";
 
   games.all = true;
   headsets.enable = true;

@@ -32,10 +32,10 @@
     ];
   };
   home-manager.users.roboticat = {
-    imports = [
-      ../../../home/base.nix
-      ../../../home/accounts/icemoon.git.nix
-      ../../../home/accounts/roboticat.home.nix
+    imports = builtins.map (p: ../../../home + p) [
+      /base.nix
+      /accounts/icemoon.git.nix
+      /accounts/roboticat.home.nix
     ];
   };
   nix.settings.trusted-users = [ "roboticat" ];
