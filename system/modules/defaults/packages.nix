@@ -14,7 +14,7 @@
     p7zip
     unrar
     #     unrar-free
-    nerd-fonts.noto-lite
   ];
+  fonts.packages = with pkgs; [ nerd-fonts.noto-lite ];
   programs.nano.nanorc = builtins.readFile ../../../home/shells/nanorc;
 }
