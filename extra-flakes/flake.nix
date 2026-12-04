@@ -2,10 +2,6 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
-    abiotic-factor = {
-      url = "path:./abiotic-factor";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     heronite = {
       url = "path:./heronite";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -26,7 +22,6 @@
     let
       lib = inputs.nixpkgs.lib;
       flakes = with inputs; [
-        abiotic-factor
         heronite
         nova-chatmix
         sshd-rando

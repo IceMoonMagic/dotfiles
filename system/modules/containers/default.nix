@@ -13,6 +13,7 @@ in
 with lib;
 {
   imports = [
+    ./abiotic-factor.nix
     ./discord-bot.nix
     ./home-assistant.nix
   ];

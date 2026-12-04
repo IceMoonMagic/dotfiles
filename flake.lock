@@ -1,24 +1,5 @@
 {
   "nodes": {
-    "abiotic-factor": {
-      "inputs": {
-        "nixpkgs": [
-          "extra-flakes",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "path": "./abiotic-factor",
-        "type": "path"
-      },
-      "original": {
-        "path": "./abiotic-factor",
-        "type": "path"
-      },
-      "parent": [
-        "extra-flakes"
-      ]
-    },
     "disko": {
       "inputs": {
         "nixpkgs": [
@@ -42,7 +23,6 @@
     },
     "extra-flakes": {
       "inputs": {
-        "abiotic-factor": "abiotic-factor",
         "heronite": "heronite",
         "nixpkgs": [
           "nixpkgs"
