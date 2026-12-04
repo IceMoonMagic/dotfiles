@@ -16,6 +16,7 @@ with lib;
     ./abiotic-factor.nix
     ./discord-bot.nix
     ./home-assistant.nix
+    ./minecraft.nix
   ];
   options.virtualisation.quadlets.enable = mkEnableOption "Podman quadlet services";
   config = {

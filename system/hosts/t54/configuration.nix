@@ -4,7 +4,6 @@
   imports = [
     ./hardware-configuration.nix
     ./disko.nix
-    ./minecraft-server.nix
   ];
 
   networking.hostName = "t54";
@@ -42,11 +41,14 @@
 
   services.sshd.enable = true;
 
-  virtualisation.quadlets.abiotic-factor = {
-    enable = true;
-    openFirewall = true;
-    gameDirectory = "/opt/Games/AbioticFactor";
-    launchArgs.serverPassword = "AK47";
-    launchArgs.worldSaveName = "Side7";
+  virtualisation.quadlets = {
+    abiotic-factor = {
+      enable = true;
+      openFirewall = true;
+      gameDirectory = "/opt/Games/AbioticFactor";
+      launchArgs.serverPassword = "AK47";
+      launchArgs.worldSaveName = "Side7";
+    };
+    minecraft.enable = true;
   };
 }
