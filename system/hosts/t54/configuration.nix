@@ -1,4 +1,4 @@
-{ config, inputs, ... }:
+{ ... }:
 
 {
   imports = [
@@ -43,12 +43,14 @@
 
   virtualisation.quadlets = {
     abiotic-factor = {
-      enable = true;
+      enable = false;
       openFirewall = true;
       gameDirectory = "/opt/Games/AbioticFactor";
       launchArgs.serverPassword = "AK47";
       launchArgs.worldSaveName = "Side7";
     };
-    minecraft.enable = true;
+    discord-bot.enable = true;
+    home-assistant.enable = true;
+    minecraft.enable = false;
   };
 }
